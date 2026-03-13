@@ -1,0 +1,27 @@
+                +-------------------------+
+                |  DeepTeam Attack Engine |
+                +-----------+-------------+
+                            |
+                            v
+                   Adversarial Prompt
+                            |
+                            v
+                 +----------------------+
+                 | Target LLM API       |
+                 | (Ollama / OpenAI)    |
+                 +----------+-----------+
+                            |
+                            v
+                    Model Response
+                            |
+                            v
+                +----------------------+
+                | Response Isolation   |
+                | + Jailbreak Detector |
+                +----------+-----------+
+                            |
+                            v
+                    JSON Log Storage
+                            |
+                            v
+                     HTML Dashboard
